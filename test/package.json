@@ -12,6 +12,6 @@
   "type": "module",
   "dependencies": {
     "@nostr/tools": "npm:@jsr/nostr__tools@^2.24.2",
-    "ws": "^8.21.3"
+    "ws": "^8.23.0"
   }
 }
